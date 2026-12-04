@@ -1,0 +1,2 @@
+{"output":"","gasUsed":"0x0"}
+{"stateRoot": "0x9e19dc3ba9dfa714b6ff892797f8e2513797e49f6ab25085bf6e973352ba2913"}

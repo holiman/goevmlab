@@ -1,0 +1,8 @@
+[
+  {
+    "name": "blobbasefee_amsterdam",
+    "pass": true,
+    "stateRoot": "0x8b212e678906de8ec33dfcfdc7148be21c194411031dcbd3a918e68a381976f4",
+    "fork": "Amsterdam"
+  }
+]

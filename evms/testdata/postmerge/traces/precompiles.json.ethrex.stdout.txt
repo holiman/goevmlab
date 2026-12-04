@@ -1,0 +1,8 @@
+[
+  {
+    "name": "precompiles-precompiles-0001",
+    "pass": true,
+    "stateRoot": "0x03585a01bb6cc431852c21a97a15e3e74872c9cb0df462b2934662a4090a825d",
+    "fork": "Osaka"
+  }
+]

@@ -100,3 +100,11 @@ martin@mediaNUK:~/workspace$ nano /home/martin/workspace/evmone/build/_deps/silk
 And you need to remove that static assertion, and try again. 
 
 The `build/bin/evmone-statetest` is the one you want.
+## Ethrex (`ethrex-evm`)
+
+ethrex runs only the Merge and later forks.
+```
+git clone https://github.com/lambdaclass/ethrex
+cd ethrex/tooling && cargo build --release -p ethrex-evm
+```
+The `tooling/target/release/ethrex-evm` is the one you want: use it with `--ethrex` or `--ethrexbatch`.

@@ -1,0 +1,8 @@
+[
+  {
+    "name": "tests/ported_static/stRevertTest/test_touch_to_empty_account_revert2_paris.py::test_touch_to_empty_account_revert2_paris[fork_Osaka-state_test]",
+    "pass": true,
+    "stateRoot": "0x60cfe5cec2a20c583d8d9d6314573f510e6dc4bbf12f9864f07800c34b07e026",
+    "fork": "Osaka"
+  }
+]

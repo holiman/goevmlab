@@ -1,0 +1,15 @@
+{"pc":0,"op":90,"gas":"0x1d4c0","gasCost":"0x2","memSize":0,"stack":[],"depth":1,"returnData":"0x","refund":0,"opName":"GAS"}
+{"pc":1,"op":96,"gas":"0x1d4be","gasCost":"0x3","memSize":0,"stack":["0x1d4be"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":3,"op":85,"gas":"0x1d4bb","gasCost":"0x1adc4","memSize":0,"stack":["0x1d4be","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"SSTORE"}
+{"pc":4,"op":96,"gas":"0x26f7","gasCost":"0x3","memSize":0,"stack":[],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":6,"op":96,"gas":"0x26f4","gasCost":"0x3","memSize":0,"stack":["0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":8,"op":96,"gas":"0x26f1","gasCost":"0x3","memSize":0,"stack":["0x0","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":10,"op":96,"gas":"0x26ee","gasCost":"0x3","memSize":0,"stack":["0x0","0x0","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":12,"op":96,"gas":"0x26eb","gasCost":"0x3","memSize":0,"stack":["0x0","0x0","0x0","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":14,"op":115,"gas":"0x26e8","gasCost":"0x3","memSize":0,"stack":["0x0","0x0","0x0","0x0","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH20"}
+{"pc":35,"op":97,"gas":"0x26e5","gasCost":"0x3","memSize":0,"stack":["0x0","0x0","0x0","0x0","0x0","0xc94f5374fce5edbc8e2a8697c15331677e6ebf0b"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH2"}
+{"pc":38,"op":241,"gas":"0x26e2","gasCost":"0x2676","memSize":0,"stack":["0x0","0x0","0x0","0x0","0x0","0xc94f5374fce5edbc8e2a8697c15331677e6ebf0b","0xea60"],"depth":1,"returnData":"0x","refund":0,"opName":"CALL"}
+{"pc":39,"op":96,"gas":"0x1b2a","gasCost":"0x3","memSize":0,"stack":["0x1"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":41,"op":85,"gas":"0x1b27","gasCost":"0x1b27","memSize":0,"stack":["0x1","0x1"],"depth":1,"returnData":"0x","refund":0,"opName":"SSTORE","error":"Out Of Gas"}
+{"output":"","gasUsed":"0x20f58","error":"Out Of Gas"}
+{"stateRoot": "0x0987e0699926949da920fc4d1e2a929553e6d6da7ff7f6e2d1d8b581346411e8"}

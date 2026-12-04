@@ -1,0 +1,67 @@
+{
+ "precompiles-precompiles-0001": {
+  "env": {
+   "currentCoinbase": "b94f5374fce5edbc8e2a8697c15331677e6ebf0b",
+   "currentDifficulty": "0x200000",
+   "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000200000",
+   "currentGasLimit": "0x26e1f476fe1e22",
+   "currentNumber": "0x1",
+   "currentTimestamp": "0x3e8",
+   "previousHash": "0x044852b2a670ade5407e78fb2863c51de9fcb96542a07186fe3aeda6bb8a116d",
+   "currentBaseFee": "0x10"
+  },
+  "pre": {
+   "0x00000000000000000000000000000ca1100b1a7e": {
+    "code": "0x7fe2e2792cd5e0ff96d0f9922ea151e0b77be2bf053a2e47ccf93164dea63841d06000527f5550faf77f779a96569138d2b1855d7b9afc4953e607550c50f0bb18271bb2fa6020527fbcd33aa1de370fa066c80410d727d76e106e7731d3c1fed74c898cbc66f449636040527fe0512be53f560fe528e9e63253399af4ec4505d905f8b843e470271747e2c0126060527f19cf808f6b55f5ad8a813fdbe0b554c3334e9176bbbe4b94d7cce71cfdf69f296080527f5c503bc51dad5f97731982c5562255c3dfa8982d4bb4bb09823d18baf86c911b60a0527f2e45502f983bc16334fa0412112fe3fb1b27549dae65f30c3293bc44c42fa97860c0527ffa361021522da7608c5ec1eef9bfb12951413ec36ff14673d30b7a435bb2e89c60e0527f2cef46473b84167b94f06c614faa88596fa052fae094259b8488648a74ff29fe61010052604060006101206000606260017f4bc5ea3792f4da978d4d2c28529a28eb8a27b41bf8921e9fc55637bdd8af8bf6f161133755600051600055602051600155",
+    "storage": {},
+    "balance": "0x989680",
+    "nonce": "0x0"
+   },
+   "0xa94f5374fce5edbc8e2a8697c15331677e6ebf0b": {
+    "code": "0x",
+    "storage": {},
+    "balance": "0xffffffffff",
+    "nonce": "0x0"
+   }
+  },
+  "config": {
+   "blobSchedule": {
+    "Osaka": {
+     "target": "0x6",
+     "max": "0x9",
+     "baseFeeUpdateFraction": "0x4c6964"
+    }
+   }
+  },
+  "transaction": {
+   "gasPrice": "0x20",
+   "nonce": "0x0",
+   "to": "0x00000000000000000000000000000Ca1100b1A7E",
+   "data": [
+    ""
+   ],
+   "gasLimit": [
+    "0x7a1200"
+   ],
+   "value": [
+    "0x00"
+   ],
+   "secretKey": "0x45a915e4d060149eb4365960e6a7a45f334393093061116b197e3240065ff2d8",
+   "sender": "0xa94f5374fce5edbc8e2a8697c15331677e6ebf0b"
+  },
+  "out": "0x",
+  "post": {
+   "Osaka": [
+    {
+     "hash": "0x03585a01bb6cc431852c21a97a15e3e74872c9cb0df462b2934662a4090a825d",
+     "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+     "indexes": {
+      "data": 0,
+      "gas": 0,
+      "value": 0
+     }
+    }
+   ]
+  }
+ }
+}

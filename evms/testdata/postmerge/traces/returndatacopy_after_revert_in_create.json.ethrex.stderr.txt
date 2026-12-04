@@ -1,0 +1,26 @@
+{"pc":0,"op":96,"gas":"0x13498","gasCost":"0x3","memSize":0,"stack":[],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":2,"op":128,"gas":"0x13495","gasCost":"0x3","memSize":0,"stack":["0x29"],"depth":1,"returnData":"0x","refund":0,"opName":"DUP1"}
+{"pc":3,"op":96,"gas":"0x13492","gasCost":"0x3","memSize":0,"stack":["0x29","0x29"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":5,"op":96,"gas":"0x1348f","gasCost":"0x3","memSize":0,"stack":["0x29","0x29","0x1e"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":7,"op":57,"gas":"0x1348c","gasCost":"0xf","memSize":0,"stack":["0x29","0x29","0x1e","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"CODECOPY"}
+{"pc":8,"op":96,"gas":"0x1347d","gasCost":"0x3","memSize":64,"stack":["0x29"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":10,"op":96,"gas":"0x1347a","gasCost":"0x3","memSize":64,"stack":["0x29","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":12,"op":240,"gas":"0x13477","gasCost":"0x7d04","memSize":64,"stack":["0x29","0x0","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"CREATE"}
+{"pc":0,"op":125,"gas":"0xb496","gasCost":"0x3","memSize":0,"stack":[],"depth":2,"returnData":"0x","refund":0,"opName":"PUSH30"}
+{"pc":31,"op":96,"gas":"0xb493","gasCost":"0x3","memSize":0,"stack":["0x111122223333444455556666777788889999aaaabbbbccccddddeeeeffff"],"depth":2,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":33,"op":82,"gas":"0xb490","gasCost":"0x6","memSize":0,"stack":["0x111122223333444455556666777788889999aaaabbbbccccddddeeeeffff","0x0"],"depth":2,"returnData":"0x","refund":0,"opName":"MSTORE"}
+{"pc":34,"op":96,"gas":"0xb48a","gasCost":"0x3","memSize":32,"stack":[],"depth":2,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":36,"op":96,"gas":"0xb487","gasCost":"0x3","memSize":32,"stack":["0x20"],"depth":2,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":38,"op":253,"gas":"0xb484","gasCost":"0x0","memSize":32,"stack":["0x20","0x0"],"depth":2,"returnData":"0x","refund":0,"opName":"REVERT","error":"RevertOpcode"}
+{"pc":13,"op":80,"gas":"0xb761","gasCost":"0x2","memSize":64,"stack":["0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"POP"}
+{"pc":14,"op":96,"gas":"0xb75f","gasCost":"0x3","memSize":64,"stack":[],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":16,"op":96,"gas":"0xb75c","gasCost":"0x3","memSize":64,"stack":["0x20"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":18,"op":96,"gas":"0xb759","gasCost":"0x3","memSize":64,"stack":["0x20","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":20,"op":62,"gas":"0xb756","gasCost":"0x6","memSize":64,"stack":["0x20","0x0","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"RETURNDATACOPY"}
+{"pc":21,"op":96,"gas":"0xb750","gasCost":"0x3","memSize":64,"stack":[],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":23,"op":81,"gas":"0xb74d","gasCost":"0x3","memSize":64,"stack":["0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"MLOAD"}
+{"pc":24,"op":96,"gas":"0xb74a","gasCost":"0x3","memSize":64,"stack":["0x111122223333444455556666777788889999aaaabbbbccccddddeeeeffff"],"depth":1,"returnData":"0x","refund":0,"opName":"PUSH1"}
+{"pc":26,"op":85,"gas":"0xb747","gasCost":"0x1388","memSize":64,"stack":["0x111122223333444455556666777788889999aaaabbbbccccddddeeeeffff","0x0"],"depth":1,"returnData":"0x","refund":0,"opName":"SSTORE"}
+{"pc":27,"op":0,"gas":"0xa3bf","gasCost":"0x0","memSize":64,"stack":[],"depth":1,"returnData":"0x","refund":0,"opName":"STOP"}
+{"output":"","gasUsed":"0xe2e1"}
+{"stateRoot": "0x77502cfa87cb0a9e36ae8a02f87c9c38dc1ca7bed5d19a517fd6e3b43176de43"}

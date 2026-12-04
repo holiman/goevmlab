@@ -106,6 +106,14 @@ var (
 		Name:  "revme",
 		Usage: "Location of reth 'revme' binary",
 	}
+	EthrexFlag = &cli.StringSliceFlag{
+		Name:  "ethrex",
+		Usage: "Location of ethrex 'ethrex-evm' binary",
+	}
+	EthrexBatchFlag = &cli.StringSliceFlag{
+		Name:  "ethrexbatch",
+		Usage: "Location of ethrex 'ethrex-evm' binary for batchmode execution",
+	}
 	Evm2Flag = &cli.StringSliceFlag{
 		Name:  "evm2",
 		Usage: "Location of 'evm2' binary",
@@ -178,6 +186,8 @@ var (
 		EvmoneFlag,
 		RethFlag,
 		Evm2Flag,
+		EthrexFlag,
+		EthrexBatchFlag,
 	}
 	traceLengthSA = utils.NewSlidingAverage()
 )
@@ -207,6 +217,8 @@ func InitVMs(c *cli.Context) []evms.Evm {
 	addVM(EvmoneFlag.Name, evms.NewEvmoneVM)
 	addVM(RethFlag.Name, evms.NewRethVM)
 	addVM(Evm2Flag.Name, evms.NewEvm2VM)
+	addVM(EthrexFlag.Name, evms.NewEthrexVM)
+	addVM(EthrexBatchFlag.Name, evms.NewEthrexBatchVM)
 
 	return vms
 }

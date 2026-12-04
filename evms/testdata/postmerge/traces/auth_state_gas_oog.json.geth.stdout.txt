@@ -1,0 +1,8 @@
+[
+  {
+    "name": "tests/amsterdam/eip8037_state_creation_gas_cost_increase/test_state_gas_set_code.py::test_auth_and_execution_state_oog_boundary[fork_Amsterdam-state_test-exact_fit]",
+    "pass": true,
+    "stateRoot": "0x1e4fc2195325a98f98d30485972f4b6c564376687a91f0bde61988488825df49",
+    "fork": "Amsterdam"
+  }
+]
