@@ -1,0 +1,8 @@
+[
+  {
+    "name": "tests/ported_static/stMemoryStressTest/test_create_bounds3.py::test_create_bounds3[fork_Osaka-state_test--g0]",
+    "pass": true,
+    "stateRoot": "0x6fe148f71cfbf607d02aade5639dea51ab2e7f60ef77ae9b4dc4614b4eb44503",
+    "fork": "Osaka"
+  }
+]

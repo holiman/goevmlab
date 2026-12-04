@@ -8,6 +8,7 @@ evmone=$EVMO_BIN   #"/home/martin/workspace/evmone-statetest"
 revm=$RETH_BIN     #"/home/user/workspace/revme"
 evm2=$EVM2_BIN     #"/home/user/workspace/evm2"
 eels=$EELS_BIN
+ethrex=$ETHREX_BIN # "/home/user/workspace/ethrex-evm"
 
 ### Geth
 
@@ -201,4 +202,33 @@ if [[ -n "$eels" ]]; then
          1>../roots/$i.eels.stdout.txt
     done
     cd ..
+fi
+
+# ethrex
+#
+# ethrex runs only the Merge and later forks, so it cannot run the cases above.
+# Its cases live in ./postmerge, traced by ethrex and by geth for comparison.
+if [[ -n "$ethrex" ]]; then
+    echo "ethrex"
+    cd ./postmerge/cases
+    for i in *.json; do
+	echo " tracing $i"
+        $ethrex statetest --trace --trace.format=json --trace.nomemory=true --trace.noreturndata=true $i \
+         2>../traces/$i.ethrex.stderr.txt \
+         1>../traces/$i.ethrex.stdout.txt
+        if [[ -n "$evm" ]]; then
+            $evm statetest --trace --trace.format=json --trace.nomemory=true --trace.noreturndata=true $i \
+             2>../traces/$i.geth.stderr.txt \
+             1>../traces/$i.geth.stdout.txt
+        fi
+    done
+    # And the stateroots, where we invoke the evm the same way that
+    # GetStateRoot does
+    for i in *.json; do
+	echo " testing $i"
+        $ethrex statetest $i \
+         2>../roots/$i.ethrex.stderr.txt \
+         1>../roots/$i.ethrex.stdout.txt
+    done
+    cd ../..
 fi

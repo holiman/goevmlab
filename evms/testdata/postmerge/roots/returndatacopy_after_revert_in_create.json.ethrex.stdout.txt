@@ -1,0 +1,8 @@
+[
+  {
+    "name": "tests/ported_static/stReturnDataTest/test_returndatacopy_following_revert_in_create.py::test_returndatacopy_following_revert_in_create[fork_Osaka-state_test]",
+    "pass": true,
+    "stateRoot": "0x77502cfa87cb0a9e36ae8a02f87c9c38dc1ca7bed5d19a517fd6e3b43176de43",
+    "fork": "Osaka"
+  }
+]

@@ -1,0 +1,37 @@
+{"pc":0,"op":127,"gas":"0xffc568","gasCost":"0x3","memSize":0,"stack":[],"depth":1,"refund":0,"opName":"PUSH32"}
+{"pc":33,"op":96,"gas":"0xffc565","gasCost":"0x3","memSize":0,"stack":["0x60006000fd000000000000000000000000000000000000000000000000000000"],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":35,"op":82,"gas":"0xffc562","gasCost":"0x6","memSize":0,"stack":["0x60006000fd000000000000000000000000000000000000000000000000000000","0x0"],"depth":1,"refund":0,"opName":"MSTORE"}
+{"pc":36,"op":96,"gas":"0xffc55c","gasCost":"0x3","memSize":32,"stack":[],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":38,"op":96,"gas":"0xffc559","gasCost":"0x3","memSize":32,"stack":["0x5"],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":40,"op":96,"gas":"0xffc556","gasCost":"0x3","memSize":32,"stack":["0x5","0x0"],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":42,"op":240,"gas":"0xffc553","gasCost":"0x2ee2","memSize":32,"stack":["0x5","0x0","0x0"],"depth":1,"refund":0,"opName":"CREATE"}
+{"pc":0,"op":96,"gas":"0xfb9818","gasCost":"0x3","memSize":0,"stack":[],"depth":2,"refund":0,"opName":"PUSH1"}
+{"pc":2,"op":96,"gas":"0xfb9815","gasCost":"0x3","memSize":0,"stack":["0x0"],"depth":2,"refund":0,"opName":"PUSH1"}
+{"pc":4,"op":253,"gas":"0xfb9812","gasCost":"0x0","memSize":0,"stack":["0x0","0x0"],"depth":2,"refund":0,"opName":"REVERT"}
+{"pc":4,"op":253,"gas":"0xfb9812","gasCost":"0x0","memSize":0,"stack":[],"depth":2,"refund":0,"opName":"REVERT","error":"execution reverted"}
+{"output":"","gasUsed":"0x6","error":"execution reverted"}
+{"pc":43,"op":80,"gas":"0xff966b","gasCost":"0x2","memSize":32,"stack":["0x0"],"depth":1,"refund":0,"opName":"POP"}
+{"pc":44,"op":90,"gas":"0xff9669","gasCost":"0x2","memSize":32,"stack":[],"depth":1,"refund":0,"opName":"GAS"}
+{"pc":45,"op":96,"gas":"0xff9667","gasCost":"0x3","memSize":32,"stack":["0xff9667"],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":47,"op":96,"gas":"0xff9664","gasCost":"0x3","memSize":32,"stack":["0xff9667","0x0"],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":49,"op":96,"gas":"0xff9661","gasCost":"0x3","memSize":32,"stack":["0xff9667","0x0","0x0"],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":51,"op":240,"gas":"0xff965e","gasCost":"0x2ee0","memSize":32,"stack":["0xff9667","0x0","0x0","0x0"],"depth":1,"refund":0,"opName":"CREATE"}
+{"output":"","gasUsed":"0x0"}
+{"pc":52,"op":90,"gas":"0xff677e","gasCost":"0x2","memSize":32,"stack":["0xff9667","0x6373a757d0b6c6edefb68d07241cb32cef53d735"],"depth":1,"refund":0,"opName":"GAS"}
+{"pc":53,"op":144,"gas":"0xff677c","gasCost":"0x3","memSize":32,"stack":["0xff9667","0x6373a757d0b6c6edefb68d07241cb32cef53d735","0xff677c"],"depth":1,"refund":0,"opName":"SWAP1"}
+{"pc":54,"op":80,"gas":"0xff6779","gasCost":"0x2","memSize":32,"stack":["0xff9667","0xff677c","0x6373a757d0b6c6edefb68d07241cb32cef53d735"],"depth":1,"refund":0,"opName":"POP"}
+{"pc":55,"op":144,"gas":"0xff6777","gasCost":"0x3","memSize":32,"stack":["0xff9667","0xff677c"],"depth":1,"refund":0,"opName":"SWAP1"}
+{"pc":56,"op":3,"gas":"0xff6774","gasCost":"0x3","memSize":32,"stack":["0xff677c","0xff9667"],"depth":1,"refund":0,"opName":"SUB"}
+{"pc":57,"op":96,"gas":"0xff6771","gasCost":"0x3","memSize":32,"stack":["0x2eeb"],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":59,"op":90,"gas":"0xff676e","gasCost":"0x2","memSize":32,"stack":["0x2eeb","0x9"],"depth":1,"refund":0,"opName":"GAS"}
+{"pc":60,"op":90,"gas":"0xff676c","gasCost":"0x2","memSize":32,"stack":["0x2eeb","0x9","0xff676c"],"depth":1,"refund":0,"opName":"GAS"}
+{"pc":61,"op":144,"gas":"0xff676a","gasCost":"0x3","memSize":32,"stack":["0x2eeb","0x9","0xff676c","0xff676a"],"depth":1,"refund":0,"opName":"SWAP1"}
+{"pc":62,"op":3,"gas":"0xff6767","gasCost":"0x3","memSize":32,"stack":["0x2eeb","0x9","0xff676a","0xff676c"],"depth":1,"refund":0,"opName":"SUB"}
+{"pc":63,"op":1,"gas":"0xff6764","gasCost":"0x3","memSize":32,"stack":["0x2eeb","0x9","0x2"],"depth":1,"refund":0,"opName":"ADD"}
+{"pc":64,"op":144,"gas":"0xff6761","gasCost":"0x3","memSize":32,"stack":["0x2eeb","0xb"],"depth":1,"refund":0,"opName":"SWAP1"}
+{"pc":65,"op":3,"gas":"0xff675e","gasCost":"0x3","memSize":32,"stack":["0xb","0x2eeb"],"depth":1,"refund":0,"opName":"SUB"}
+{"pc":66,"op":96,"gas":"0xff675b","gasCost":"0x3","memSize":32,"stack":["0x2ee0"],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":68,"op":85,"gas":"0xff6758","gasCost":"0x2f44","memSize":32,"stack":["0x2ee0","0x0"],"depth":1,"refund":0,"opName":"SSTORE"}
+{"pc":69,"op":0,"gas":"0xfdb994","gasCost":"0x0","memSize":32,"stack":[],"depth":1,"refund":0,"opName":"STOP"}
+{"output":"","gasUsed":"0x20bd4"}
+{"stateRoot": "0x701fffdba80ef4869592b74672db198bf867c18b1ba3dc3052c7a36c8acd516e"}

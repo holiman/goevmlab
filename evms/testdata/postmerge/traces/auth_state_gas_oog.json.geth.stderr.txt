@@ -1,0 +1,6 @@
+{"pc":0,"op":96,"gas":"0x1adca","gasCost":"0x3","memSize":0,"stack":[],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":2,"op":96,"gas":"0x1adc7","gasCost":"0x3","memSize":0,"stack":["0x1"],"depth":1,"refund":0,"opName":"PUSH1"}
+{"pc":4,"op":85,"gas":"0x1adc4","gasCost":"0x2f44","memSize":0,"stack":["0x1","0x0"],"depth":1,"refund":0,"opName":"SSTORE"}
+{"pc":5,"op":0,"gas":"0x0","gasCost":"0x0","memSize":0,"stack":[],"depth":1,"refund":0,"opName":"STOP"}
+{"output":"","gasUsed":"0x1adca"}
+{"stateRoot": "0x1e4fc2195325a98f98d30485972f4b6c564376687a91f0bde61988488825df49"}

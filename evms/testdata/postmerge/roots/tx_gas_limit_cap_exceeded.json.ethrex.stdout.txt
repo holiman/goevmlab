@@ -1,0 +1,8 @@
+[
+  {
+    "name": "tests/osaka/eip7825_transaction_gas_limit_cap/test_eip_mainnet.py::test_tx_gas_limit_cap_exceeded[fork_Osaka-state_test]",
+    "pass": true,
+    "stateRoot": "0xf405c122bb06679c01ad38beb57027123caf2f48f41802798962b92065da00e3",
+    "fork": "Osaka"
+  }
+]
